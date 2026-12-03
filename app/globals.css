@@ -199,7 +199,7 @@ form [role="status"] { color: var(--clay); font-weight: 600; min-height: 1.2rem;
 
 /* ---------- hero photo: real portrait frame ---------- */
 .hero-photo { aspect-ratio: 4 / 5; padding: 1.2rem; }
-.hero-photo img { width: 100%; max-width: none; height: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 24%; border-radius: 14px; border: 5px solid var(--chalk); }
+.hero-photo img { width: 100%; max-width: none; height: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 12%; border-radius: 14px; border: 5px solid var(--chalk); }
 .hero-photo figcaption { bottom: 0.85rem; }
 
 /* ---------- gallery (masonry) ---------- */
