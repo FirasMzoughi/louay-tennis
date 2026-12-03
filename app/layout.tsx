@@ -23,7 +23,8 @@ export default function RootLayout({ children }: { children: ReactNode }) {
               {coach.name}
             </Link>
             <nav aria-label="Main">
-              <Link href="/tennis/">Tennis</Link>
+              <Link href="/coach/">Coach</Link>
+            <Link href="/tennis/">Tennis</Link>
               <Link href="/badminton/">Badminton</Link>
               <Link href="/fitness/">Fitness</Link>
               <Link className="nav-cta" href="/#contact">Book a lesson</Link>
@@ -35,7 +36,9 @@ export default function RootLayout({ children }: { children: ReactNode }) {
           <div className="wrap foot-inner">
             <div>
               <p className="foot-name">{coach.name}</p>
-              <p className="foot-sub">{coach.title} · {coach.location}</p>
+              <p className="foot-sub">{coach.role}</p>
+              <p className="foot-sub"><a href={`https://wa.me/${coach.whatsapp}`}>{coach.phone}</a> · <a href={`mailto:${coach.email}`}>{coach.email}</a></p>
+              <p className="foot-sub">{coach.location}</p>
             </div>
             <Social />
           </div>

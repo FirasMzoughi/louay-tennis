@@ -196,3 +196,50 @@ form [role="status"] { color: var(--clay); font-weight: 600; min-height: 1.2rem;
 }
 
 #contact .social { margin-top: 1.25rem; }
+
+/* ---------- hero photo: real portrait frame ---------- */
+.hero-photo { aspect-ratio: 4 / 5; padding: 1.2rem; }
+.hero-photo img { width: 100%; max-width: none; height: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 24%; border-radius: 14px; border: 5px solid var(--chalk); }
+.hero-photo figcaption { bottom: 0.85rem; }
+
+/* ---------- gallery (masonry) ---------- */
+.gallery { column-count: 3; column-gap: 1rem; }
+.gallery figure { break-inside: avoid; margin: 0 0 1rem; }
+.gallery img { width: 100%; display: block; border-radius: 12px; border: 1px solid var(--rule); }
+
+/* ---------- coach page ---------- */
+.coach-intro { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: 2.5rem; align-items: start; }
+.coach-portrait img { width: 100%; border-radius: 16px; border: 3px solid var(--ink); box-shadow: 8px 8px 0 var(--clay); }
+.bio-p { margin-bottom: 1rem; color: var(--ink-soft); }
+.objective { font-family: var(--font-display); font-size: 1.15rem; line-height: 1.3; color: var(--clay); border-left: 4px solid var(--ball); padding-left: 1rem; margin-top: 1.5rem; }
+.timeline { display: grid; gap: 2rem; }
+.job-head { display: flex; justify-content: space-between; gap: 1rem; align-items: baseline; flex-wrap: wrap; }
+.job-period { color: var(--ink-soft); font-weight: 600; font-size: 0.9rem; }
+.job-place { color: var(--clay); font-weight: 700; margin: 0.2rem 0 0.9rem; }
+.ticks { list-style: none; display: grid; gap: 0.55rem; }
+.ticks li { position: relative; padding-left: 1.5rem; color: var(--ink-soft); }
+.ticks li::before { content: ""; position: absolute; left: 0; top: 0.52em; width: 0.6rem; height: 0.6rem; background: var(--ball); border: 1.5px solid var(--ink); border-radius: 2px; }
+.ticks.big li { color: var(--ink); font-weight: 600; }
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem 3rem; align-items: start; }
+.plain { list-style: none; display: grid; gap: 0.75rem; }
+.plain li { display: flex; justify-content: space-between; gap: 1rem; border-bottom: 1px solid var(--rule); padding-bottom: 0.6rem; }
+.plain strong { font-weight: 700; }
+.plain span { color: var(--ink-soft); text-align: right; }
+.chips { list-style: none; display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.chips li { border: 2px solid var(--ink); border-radius: 999px; padding: 0.4rem 0.9rem; font-weight: 600; font-size: 0.9rem; }
+
+/* ---------- direct contact links ---------- */
+.contact-direct { list-style: none; display: grid; gap: 0.4rem; margin: 1.25rem 0 0; }
+.contact-direct a { font-weight: 700; color: var(--clay); text-decoration: none; }
+.contact-direct a:hover { text-decoration: underline; }
+.foot-sub a { color: inherit; text-decoration: none; }
+.foot-sub a:hover { text-decoration: underline; }
+
+@media (max-width: 820px) {
+  .gallery { column-count: 2; }
+  .coach-intro, .two-col { grid-template-columns: 1fr; }
+  .coach-portrait { max-width: 360px; }
+}
+@media (max-width: 520px) {
+  .gallery { column-count: 1; }
+}

@@ -2,9 +2,10 @@ import Link from "next/link";
 import { Rows, Section } from "./blocks";
 import ContactForm from "./ContactForm";
 import Court from "./Court";
+import Gallery from "./Gallery";
 import CourtLines from "./CourtLines";
 import Social from "./Social";
-import { benefits, coach, faq, programs, session } from "./site";
+import { benefits, bio, coach, faq, programs, session } from "./site";
 
 export default function Home() {
   return (
@@ -45,6 +46,14 @@ export default function Home() {
         </p>
       </section>
 
+      <section className="block wrap">
+        <div className="block-head">
+          <h2>On court</h2>
+          <p className="intro">Lessons and training sessions in Sahline, Monastir.</p>
+        </div>
+        <Gallery />
+      </section>
+
       <Section title="Why play sport">
         <Rows items={benefits} />
       </Section>
@@ -74,14 +83,8 @@ export default function Home() {
         <div className="wrap split">
           <div className="block-head"><h2>About Louay</h2></div>
           <div>
-            <p>
-              Louay Mzoughi is a physical education and sports teacher, a 2nd degree certified
-              tennis coach and a badminton coach based in Sahline.
-            </p>
-            <p>
-              His lessons combine sound technique with physical preparation, at a pace that
-              suits each player.
-            </p>
+            {bio.map((p) => <p key={p.slice(0, 20)} className="bio-p">{p}</p>)}
+            <p><Link className="textlink" href="/coach/">Read the full profile</Link></p>
           </div>
         </div>
       </section>
@@ -91,6 +94,10 @@ export default function Home() {
           <div className="block-head"><h2>Book a lesson</h2></div>
           <p>Say who the lesson is for and when you can play, and I will reply with times and prices.</p>
           <p className="book-meta">{coach.location}</p>
+          <ul className="contact-direct">
+            <li><a href={`https://wa.me/${coach.whatsapp}`}>WhatsApp {coach.phone}</a></li>
+            <li><a href={`mailto:${coach.email}`}>{coach.email}</a></li>
+          </ul>
           <Social />
         </div>
         <ContactForm />

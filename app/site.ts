@@ -1,17 +1,21 @@
 // Edit this file to change the text and contact details on the website.
 export const coach = {
   name: "Louay Mzoughi",
-  title: "Certified tennis coach, 2nd degree",
+  title: "2nd degree certified tennis coach",
+  role: "Physical education teacher & certified tennis coach",
   location: "Sahline, Monastir, Tunisia",
   photo: "/louay.jpg",
 
-  // Fill these in. Empty ones show as "coming soon".
-  whatsapp: "", // digits only, with country code, e.g. 216 followed by the number
-  email: "",
-  linkedin: "", // full profile address, starting with https://
-  instagram: "", // full profile address, starting with https://
-  facebook: "", // full page address, starting with https://
-};
+  // Real contact details from the CV.
+  phone: "+216 94 903 295",
+  whatsapp: "21694903295", // digits only, country code first (no + or spaces)
+  email: "louaymzoughi25@gmail.com",
+
+  // Add these when you have them; empty ones show as "coming soon".
+  linkedin: "",
+  instagram: "",
+  facebook: "",
+}
 
 export const programs = [
   {
@@ -78,4 +82,71 @@ export const faq = [
   { q: "Do I need my own racket?", a: "Ask before your first lesson, and do not buy one before getting advice on size." },
   { q: "How often should I practise?", a: "Once a week is a good start. Twice a week usually brings faster progress." },
   { q: "How much does a lesson cost?", a: "Send a message with the age, level and number of players to ask for the price." },
+];
+
+export const bio = [
+  "Louay Mzoughi is a physical education graduate and a 2nd degree certified tennis coach based in Sahline, Monastir. He coaches children and young players at Club Tennis Sayada and has taught physical education in secondary schools.",
+  "He plans structured sessions with clear objectives, explains each skill simply, and adapts drills to a player's age and level. Alongside tennis he brings a background in badminton and taekwondo, and a strong interest in physical preparation, coordination and long-term development.",
+];
+
+export const objective =
+  "To support each player's development with safe, positive and age-appropriate coaching, and to keep building toward an international coaching career.";
+
+export const experience = [
+  {
+    role: "Tennis coach",
+    place: "Club Tennis Sayada, Tunisia",
+    points: [
+      "Leads tennis for children and young players in a club setting.",
+      "Builds sessions with clear objectives and progressive exercises.",
+      "Develops the core strokes: forehand, backhand and serve.",
+      "Works on movement, coordination, footwork, reaction and court positioning.",
+      "Adapts drills and equipment to each player's age and level.",
+    ],
+  },
+  {
+    role: "Physical education teaching internship",
+    place: "Lycée Ahmed Amara, El Kef",
+    period: "Oct 2025 – May 2026",
+    points: [
+      "Prepared and taught PE lessons for secondary-school classes.",
+      "Taught gymnastics, shot put and sprinting, from simple to complex.",
+      "Practised class organisation, timing, equipment use and supervision.",
+    ],
+  },
+];
+
+export const education = [
+  { title: "Bachelor's degree in Physical Education and Sports", place: "Higher Institute of Sport and Physical Education of El Kef" },
+  { title: "Sports Baccalaureate", place: "2022" },
+];
+
+export const certifications = [
+  "Tennis coaching certificate — 2nd degree (2026)",
+  "Badminton coaching certificate",
+  "Taekwondo black belt — former young champion",
+];
+
+export const skills = [
+  "Session planning", "Technical instruction", "Physical preparation",
+  "Sports pedagogy", "Youth development", "Coordination & footwork",
+  "Communication", "Leadership", "Organisation",
+];
+
+export const languages = [
+  { name: "Arabic", level: "Native" },
+  { name: "French", level: "Professional" },
+  { name: "English", level: "Working" },
+  { name: "Spanish", level: "Learning" },
+];
+
+export const gallery = [
+  { src: "/photos/g2.jpg", alt: "Louay with a group of young players at the net" },
+  { src: "/photos/g3.jpg", alt: "Louay coaching a young player one to one" },
+  { src: "/photos/g1.jpg", alt: "Louay with four of his students at sunset" },
+  { src: "/photos/g4.jpg", alt: "Children training with cones and agility rings" },
+  { src: "/photos/g7.jpg", alt: "The tennis court where lessons take place" },
+  { src: "/photos/g5.jpg", alt: "A young player sprinting through a footwork drill" },
+  { src: "/photos/g6.jpg", alt: "The court at sunset" },
+  { src: "/photos/g8.jpg", alt: "Louay with a group of happy students" },
 ];
