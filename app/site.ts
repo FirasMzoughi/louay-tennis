@@ -14,8 +14,8 @@ export const coach = {
   // Add these when you have them; empty ones show as "coming soon".
   youtube: "https://www.youtube.com/@TenniswithLou",
   linkedin: "",
-  instagram: "",
-  facebook: "",
+  instagram: "https://www.instagram.com/louaymzoughi",
+  facebook: "https://www.facebook.com/louaymzoughi",
 }
 
 export const programs = [
