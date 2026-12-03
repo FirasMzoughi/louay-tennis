@@ -2,6 +2,7 @@ import { coach } from "./site";
 
 const links = [
   { name: "WhatsApp", url: coach.whatsapp && `https://wa.me/${coach.whatsapp}` },
+  { name: "YouTube", url: coach.youtube },
   { name: "LinkedIn", url: coach.linkedin },
   { name: "Instagram", url: coach.instagram },
   { name: "Facebook", url: coach.facebook },

@@ -12,6 +12,7 @@ export const coach = {
   email: "louaymzoughi25@gmail.com",
 
   // Add these when you have them; empty ones show as "coming soon".
+  youtube: "https://www.youtube.com/@TenniswithLou",
   linkedin: "",
   instagram: "",
   facebook: "",
