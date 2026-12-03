@@ -13,7 +13,7 @@ export const coach = {
 
   // Add these when you have them; empty ones show as "coming soon".
   youtube: "https://www.youtube.com/@TenniswithLou",
-  linkedin: "",
+  linkedin: "https://www.linkedin.com/in/louay-mzoughi-7809a022b/",
   instagram: "https://www.instagram.com/louaymzoughi",
   facebook: "https://www.facebook.com/louaymzoughi",
 }
