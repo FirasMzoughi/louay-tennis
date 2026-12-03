@@ -5,6 +5,7 @@ import "@fontsource-variable/bricolage-grotesque/wdth.css";
 import "@fontsource-variable/archivo/wdth.css";
 import "./globals.css";
 import { coach } from "./site";
+import Nav from "./Nav";
 import Social from "./Social";
 
 export const metadata: Metadata = {
@@ -22,13 +23,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
               <span className="brand-mark" aria-hidden="true" />
               {coach.name}
             </Link>
-            <nav aria-label="Main">
-              <Link href="/coach/">Coach</Link>
-            <Link href="/tennis/">Tennis</Link>
-              <Link href="/badminton/">Badminton</Link>
-              <Link href="/fitness/">Fitness</Link>
-              <Link className="nav-cta" href="/#contact">Book a lesson</Link>
-            </nav>
+            <Nav />
           </div>
         </header>
         {children}
